@@ -14,6 +14,7 @@ pieces that are useful beyond one house end up public.
 | [homeassistant-mcp](https://github.com/chaosbit-dev/homeassistant-mcp) | MCP server for Home Assistant: read states, history and cameras, control devices, and manage the registry behind fail-closed write gates. |
 | [paperless-mcp](https://github.com/chaosbit-dev/paperless-mcp) | MCP server for Paperless-ngx: find documents and read their extracted fields, without returning document text. |
 | [obsidian-git-mcp](https://github.com/chaosbit-dev/obsidian-git-mcp) | MCP server for an Obsidian vault kept in git: search, read, create, edit, move and delete notes, one commit per change with links kept intact. |
+| [ledger-mcp](https://github.com/chaosbit-dev/ledger-mcp) | MCP server for a multi-session agent ledger: read who holds which claim, open threads and live sessions, read-only. |
 
 ## How we work
 
